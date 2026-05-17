@@ -11,3 +11,11 @@ Hướng dẫn nhanh:
 2. Chạy `git add . && git commit -m "Add files for Tuan09" && git push` để cập nhật lên GitHub.
 
 Nếu cần, tôi có thể giúp thêm file, cấu trúc dự án hoặc đẩy bằng SSH/token.
+
+Thêm ảnh/screenshots: đặt các file ảnh vào thư mục `assets/`.
+
+Thư mục mẫu trong repo:
+
+- `README.md` - tài liệu chính.
+- `assets/` - nơi đặt ảnh/screenshots liên quan.
+

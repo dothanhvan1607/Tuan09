@@ -1,0 +1,15 @@
+Vui lòng sao chép ảnh (screenshots) vào thư mục này trước khi commit.
+
+Hướng dẫn nhanh:
+1. Kéo/thả các ảnh vào `Tuan09/assets/` trên máy của bạn.
+2. Chạy trong terminal từ thư mục `Tuan09`:
+
+```bash
+git add assets/*
+git commit -m "Add screenshots for Tuan09"
+git push
+```
+
+Ghi chú:
+- Tránh commit file lớn không cần thiết.
+- Nếu bạn muốn, tôi có thể giúp upload ảnh nếu bạn cho phép tải lên workspace.
